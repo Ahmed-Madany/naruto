@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-bg {
+  background-color: #d25227;
+  padding: 60px 20px;
+  color: #ffffff; 
+  font-family: "Poppins", sans-serif;
+}
+.skill-bg h2 {
+  color: #FFD580;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.skill-intro {
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #f5f5f5;
+  }
+
+
+.skill-names {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.progress {
+  display: flex;
+  align-items: center;
+  width: 280px;
+  height: 28px;
+  background-color: #1c1c1c;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 12px auto;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+.label {
+  background-color: #212121;
+  color: #fff;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bar {
+  flex: 1;
+  height: 100%;
+  background-color: #2c2c2c;
+  position: relative;
+}
+
+.fill {
+  height: 100%;
+  width: 0;
+  transition: width 1s ease-in-out;
+  border-radius: 0 6px 6px 0;
+}
+
+
+.fill.shadow-clone { background: linear-gradient(90deg, #66BB6A, #2E7D32); }
+.fill.rasengan     { background: linear-gradient(90deg, #64B5F6, #1976D2); }
+.fill.sage         { background: linear-gradient(90deg, #FFB74D, #F57C00); }
+.fill.kurama       { background: linear-gradient(90deg, #EF5350, #B71C1C); }
+.fill.beast        { background: linear-gradient(90deg, #FF8A65, #E65100); }
+.fill.sixpaths     { background: linear-gradient(90deg, #BA68C8, #6A1B9A); }
+.fill.baryon       { background: linear-gradient(90deg, #FFF176, #FBC02D); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .progress {
+  display: flex;
+  align-items: center;
+  width: 250px;
+  height: 25px;
+  background-color: #333; 
+  border-radius: 4px;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.label {
+  background-color: #a19f9c; 
+  color: white;
+  padding: 0 10px;
+  font-size: 12px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bar {
+  flex: 1;
+  height: 100%;
+  background-color: #eee; 
+  position: relative;
+}
+
+.fill {
+  height: 100%;
+  background-color: #7db7ff; 
+  width: 0;
+  transition: width 0.5s ease;
+} */

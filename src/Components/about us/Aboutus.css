@@ -1,0 +1,58 @@
+
+.about-bg {
+    background-color: #d25227;
+    
+}
+.about-section {
+ background: #d25227 ;
+    padding: 60px 20px;
+  color: #ffffff; /* خليه أبيض */
+
+}
+
+.about-title {
+  color: #FFD580; 
+    font-size: 36px;
+    font-weight: bold;
+    
+  
+}
+
+.title-underline {
+  width: 80px;
+  height: 8px;
+  margin: 12px 0 20px 0;
+  border-radius: 6px;
+  transform: rotate(-12deg);
+  background: linear-gradient(90deg, #ffb347, #ff6a00);
+  box-shadow: 0 6px 18px rgba(255,106,0,0.18);
+}
+.about-text {
+  color: #ffffff; /* أبيض نقي */
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 560px;
+  margin-bottom: 28px;
+
+
+
+}
+
+.about-button {
+ --bs-btn-padding-x: 22px;
+  --bs-btn-padding-y: 10px;
+  --bs-btn-border-radius: 8px;
+
+  background-color: #ff6a00; /* برتقالي */
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(230,90,20,0.18);
+}
+
+.about-button:hover {
+ background-color: #e85c0d; /* أغمق شوية */
+  color: #fff;
+  transform: translateY(-2px);
+  transition: all 160ms ease;}
+

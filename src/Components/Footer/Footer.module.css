@@ -1,0 +1,81 @@
+.footerBg {
+  background-color: #1a1a1a;
+  font-family: "Poppins", sans-serif;
+}
+
+.footerTitle {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #f39c12;
+}
+
+.footerText {
+  color: #dcdcdc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footerLinks {
+  list-style: none;
+  padding: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 10px;
+}
+
+.footerLinks a {
+  color: #dcdcdc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerLinks a:hover {
+  color: #f39c12;
+}
+
+.socialIcons {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+}
+
+.socialIcons a {
+  color: #dcdcdc;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #f39c12;
+  transform: translateY(-5px);
+}
+
+.footerLine {
+  border-top: 1px solid #444;
+  margin: 20px 0;
+}
+
+.footerCopy {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+.footerCopy a {
+  color: #f39c12;
+  text-decoration: none;
+}
+.footerCopy a:hover {
+  text-decoration: underline;
+}
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.footerRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
